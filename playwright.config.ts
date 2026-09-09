@@ -5,6 +5,7 @@ export default defineConfig({
   use: {
     baseURL: "http://127.0.0.1:3000",
     trace: "on-first-retry",
+    headless: false
   },
   webServer: {
     command: "npm run dev -- --hostname 127.0.0.1 --port 3000",
@@ -12,4 +13,9 @@ export default defineConfig({
     reuseExistingServer: true,
   },
   projects: [{ name: "chromium", use: { ...devices["Desktop Chrome"] } }],
+  reporter: [
+    ['list'],
+    ['html', { open: 'never' }],
+    ['playwright-testreport-io/reporter', { outputDir: 'testreport', fileName: 'results.json' }]
+  ],
 });

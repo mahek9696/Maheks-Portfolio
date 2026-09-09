@@ -1,0 +1,3079 @@
+{
+  "runId": "1788934900749",
+  "startedAt": "2026-09-09T06:21:52.221Z",
+  "finishedAt": "2026-09-09T06:22:13.576Z",
+  "projectName": "qa-engineer-portfolio",
+  "projects": [
+    "chromium"
+  ],
+  "environment": {
+    "os": "Windows_NT 10.0.26200",
+    "browser": "chromium",
+    "playwright": "1.63.0",
+    "node": "24.17.0"
+  },
+  "totals": {
+    "tests": 13,
+    "passed": 12,
+    "failed": 1,
+    "skipped": 0,
+    "timedOut": 0,
+    "flaky": 0,
+    "durationMs": 55890
+  },
+  "tests": [
+    {
+      "id": "04b1933a510f5950895a-8979a72b72683e2b887c",
+      "title": "Navigate to the About section",
+      "fullTitle": [
+        "",
+        "chromium",
+        "header-tabs\\about.spec.ts",
+        "Header navigation tabs",
+        "Navigate to the About section"
+      ],
+      "projectName": "chromium",
+      "browserName": "chromium",
+      "file": "C:\\Users\\MahekPatel\\mcp-qa-learning\\tests\\header-tabs\\about.spec.ts",
+      "line": 4,
+      "column": 7,
+      "annotations": [],
+      "retries": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "durationMs": 4737,
+      "startedAt": "2026-09-09T06:21:53.315Z",
+      "finishedAt": "2026-09-09T06:21:58.052Z",
+      "error": null,
+      "stdout": [],
+      "stderr": [],
+      "attachments": [],
+      "steps": [
+        {
+          "title": "Before Hooks",
+          "category": "hook",
+          "startTime": "2026-09-09T06:21:53.335Z",
+          "durationMs": 1326,
+          "error": null
+        },
+        {
+          "title": "Navigate",
+          "category": "pw:api",
+          "startTime": "2026-09-09T06:21:54.662Z",
+          "durationMs": 3812,
+          "error": null
+        },
+        {
+          "title": "Expect \"toBeVisible\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:21:58.483Z",
+          "durationMs": 72,
+          "error": null
+        },
+        {
+          "title": "Expect \"toHaveAttribute\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:21:58.556Z",
+          "durationMs": 6,
+          "error": null
+        },
+        {
+          "title": "Click",
+          "category": "pw:api",
+          "startTime": "2026-09-09T06:21:58.563Z",
+          "durationMs": 105,
+          "error": null
+        },
+        {
+          "title": "Expect \"toHaveURL\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:21:58.669Z",
+          "durationMs": 6,
+          "error": null
+        },
+        {
+          "title": "Expect \"toBeVisible\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:21:58.676Z",
+          "durationMs": 5,
+          "error": null
+        },
+        {
+          "title": "After Hooks",
+          "category": "hook",
+          "startTime": "2026-09-09T06:21:58.681Z",
+          "durationMs": 29,
+          "error": null
+        }
+      ],
+      "attempts": [
+        {
+          "id": "04b1933a510f5950895a-8979a72b72683e2b887c",
+          "title": "Navigate to the About section",
+          "fullTitle": [
+            "",
+            "chromium",
+            "header-tabs\\about.spec.ts",
+            "Header navigation tabs",
+            "Navigate to the About section"
+          ],
+          "projectName": "chromium",
+          "browserName": "chromium",
+          "file": "C:\\Users\\MahekPatel\\mcp-qa-learning\\tests\\header-tabs\\about.spec.ts",
+          "line": 4,
+          "column": 7,
+          "annotations": [],
+          "retries": 0,
+          "status": "passed",
+          "expectedStatus": "passed",
+          "durationMs": 4737,
+          "startedAt": "2026-09-09T06:21:53.315Z",
+          "finishedAt": "2026-09-09T06:21:58.052Z",
+          "error": null,
+          "stdout": [],
+          "stderr": [],
+          "attachments": [],
+          "steps": [
+            {
+              "title": "Before Hooks",
+              "category": "hook",
+              "startTime": "2026-09-09T06:21:53.335Z",
+              "durationMs": 1326,
+              "error": null
+            },
+            {
+              "title": "Navigate",
+              "category": "pw:api",
+              "startTime": "2026-09-09T06:21:54.662Z",
+              "durationMs": 3812,
+              "error": null
+            },
+            {
+              "title": "Expect \"toBeVisible\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:21:58.483Z",
+              "durationMs": 72,
+              "error": null
+            },
+            {
+              "title": "Expect \"toHaveAttribute\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:21:58.556Z",
+              "durationMs": 6,
+              "error": null
+            },
+            {
+              "title": "Click",
+              "category": "pw:api",
+              "startTime": "2026-09-09T06:21:58.563Z",
+              "durationMs": 105,
+              "error": null
+            },
+            {
+              "title": "Expect \"toHaveURL\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:21:58.669Z",
+              "durationMs": 6,
+              "error": null
+            },
+            {
+              "title": "Expect \"toBeVisible\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:21:58.676Z",
+              "durationMs": 5,
+              "error": null
+            },
+            {
+              "title": "After Hooks",
+              "category": "hook",
+              "startTime": "2026-09-09T06:21:58.681Z",
+              "durationMs": 29,
+              "error": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "826bf638ae3fd416a595-1e6a4dc0013d1f6377d4",
+      "title": "Navigate to the page top with the header brand link",
+      "fullTitle": [
+        "",
+        "chromium",
+        "header-tabs\\brand-home.spec.ts",
+        "Header navigation tabs",
+        "Navigate to the page top with the header brand link"
+      ],
+      "projectName": "chromium",
+      "browserName": "chromium",
+      "file": "C:\\Users\\MahekPatel\\mcp-qa-learning\\tests\\header-tabs\\brand-home.spec.ts",
+      "line": 4,
+      "column": 7,
+      "annotations": [],
+      "retries": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "durationMs": 4623,
+      "startedAt": "2026-09-09T06:21:53.615Z",
+      "finishedAt": "2026-09-09T06:21:58.238Z",
+      "error": null,
+      "stdout": [],
+      "stderr": [],
+      "attachments": [],
+      "steps": [
+        {
+          "title": "Before Hooks",
+          "category": "hook",
+          "startTime": "2026-09-09T06:21:53.658Z",
+          "durationMs": 2196,
+          "error": null
+        },
+        {
+          "title": "Navigate",
+          "category": "pw:api",
+          "startTime": "2026-09-09T06:21:55.854Z",
+          "durationMs": 3193,
+          "error": null
+        },
+        {
+          "title": "Expect \"toBeVisible\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:21:59.096Z",
+          "durationMs": 48,
+          "error": null
+        },
+        {
+          "title": "Expect \"toHaveAttribute\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:21:59.145Z",
+          "durationMs": 9,
+          "error": null
+        },
+        {
+          "title": "Click",
+          "category": "pw:api",
+          "startTime": "2026-09-09T06:21:59.155Z",
+          "durationMs": 133,
+          "error": null
+        },
+        {
+          "title": "Expect \"toHaveURL\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:21:59.288Z",
+          "durationMs": 7,
+          "error": null
+        },
+        {
+          "title": "Expect \"toBeVisible\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:21:59.296Z",
+          "durationMs": 7,
+          "error": null
+        },
+        {
+          "title": "After Hooks",
+          "category": "hook",
+          "startTime": "2026-09-09T06:21:59.304Z",
+          "durationMs": 25,
+          "error": null
+        }
+      ],
+      "attempts": [
+        {
+          "id": "826bf638ae3fd416a595-1e6a4dc0013d1f6377d4",
+          "title": "Navigate to the page top with the header brand link",
+          "fullTitle": [
+            "",
+            "chromium",
+            "header-tabs\\brand-home.spec.ts",
+            "Header navigation tabs",
+            "Navigate to the page top with the header brand link"
+          ],
+          "projectName": "chromium",
+          "browserName": "chromium",
+          "file": "C:\\Users\\MahekPatel\\mcp-qa-learning\\tests\\header-tabs\\brand-home.spec.ts",
+          "line": 4,
+          "column": 7,
+          "annotations": [],
+          "retries": 0,
+          "status": "passed",
+          "expectedStatus": "passed",
+          "durationMs": 4623,
+          "startedAt": "2026-09-09T06:21:53.615Z",
+          "finishedAt": "2026-09-09T06:21:58.238Z",
+          "error": null,
+          "stdout": [],
+          "stderr": [],
+          "attachments": [],
+          "steps": [
+            {
+              "title": "Before Hooks",
+              "category": "hook",
+              "startTime": "2026-09-09T06:21:53.658Z",
+              "durationMs": 2196,
+              "error": null
+            },
+            {
+              "title": "Navigate",
+              "category": "pw:api",
+              "startTime": "2026-09-09T06:21:55.854Z",
+              "durationMs": 3193,
+              "error": null
+            },
+            {
+              "title": "Expect \"toBeVisible\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:21:59.096Z",
+              "durationMs": 48,
+              "error": null
+            },
+            {
+              "title": "Expect \"toHaveAttribute\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:21:59.145Z",
+              "durationMs": 9,
+              "error": null
+            },
+            {
+              "title": "Click",
+              "category": "pw:api",
+              "startTime": "2026-09-09T06:21:59.155Z",
+              "durationMs": 133,
+              "error": null
+            },
+            {
+              "title": "Expect \"toHaveURL\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:21:59.288Z",
+              "durationMs": 7,
+              "error": null
+            },
+            {
+              "title": "Expect \"toBeVisible\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:21:59.296Z",
+              "durationMs": 7,
+              "error": null
+            },
+            {
+              "title": "After Hooks",
+              "category": "hook",
+              "startTime": "2026-09-09T06:21:59.304Z",
+              "durationMs": 25,
+              "error": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "53b0c25e23d1eba94de4-a0878c5619fe9d7cb4e1",
+      "title": "Navigate to the Projects section",
+      "fullTitle": [
+        "",
+        "chromium",
+        "header-tabs\\projects.spec.ts",
+        "Header navigation tabs",
+        "Navigate to the Projects section"
+      ],
+      "projectName": "chromium",
+      "browserName": "chromium",
+      "file": "C:\\Users\\MahekPatel\\mcp-qa-learning\\tests\\header-tabs\\projects.spec.ts",
+      "line": 4,
+      "column": 7,
+      "annotations": [],
+      "retries": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "durationMs": 4325,
+      "startedAt": "2026-09-09T06:21:53.709Z",
+      "finishedAt": "2026-09-09T06:21:58.034Z",
+      "error": null,
+      "stdout": [],
+      "stderr": [],
+      "attachments": [],
+      "steps": [
+        {
+          "title": "Before Hooks",
+          "category": "hook",
+          "startTime": "2026-09-09T06:21:53.736Z",
+          "durationMs": 2464,
+          "error": null
+        },
+        {
+          "title": "Navigate",
+          "category": "pw:api",
+          "startTime": "2026-09-09T06:21:56.201Z",
+          "durationMs": 2852,
+          "error": null
+        },
+        {
+          "title": "Expect \"toBeVisible\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:21:59.139Z",
+          "durationMs": 56,
+          "error": null
+        },
+        {
+          "title": "Expect \"toHaveAttribute\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:21:59.196Z",
+          "durationMs": 67,
+          "error": null
+        },
+        {
+          "title": "Click",
+          "category": "pw:api",
+          "startTime": "2026-09-09T06:21:59.264Z",
+          "durationMs": 244,
+          "error": null
+        },
+        {
+          "title": "Expect \"toHaveURL\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:21:59.509Z",
+          "durationMs": 16,
+          "error": null
+        },
+        {
+          "title": "Expect \"toBeVisible\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:21:59.525Z",
+          "durationMs": 30,
+          "error": null
+        },
+        {
+          "title": "Expect \"toBeVisible\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:21:59.557Z",
+          "durationMs": 5,
+          "error": null
+        },
+        {
+          "title": "After Hooks",
+          "category": "hook",
+          "startTime": "2026-09-09T06:21:59.563Z",
+          "durationMs": 38,
+          "error": null
+        }
+      ],
+      "attempts": [
+        {
+          "id": "53b0c25e23d1eba94de4-a0878c5619fe9d7cb4e1",
+          "title": "Navigate to the Projects section",
+          "fullTitle": [
+            "",
+            "chromium",
+            "header-tabs\\projects.spec.ts",
+            "Header navigation tabs",
+            "Navigate to the Projects section"
+          ],
+          "projectName": "chromium",
+          "browserName": "chromium",
+          "file": "C:\\Users\\MahekPatel\\mcp-qa-learning\\tests\\header-tabs\\projects.spec.ts",
+          "line": 4,
+          "column": 7,
+          "annotations": [],
+          "retries": 0,
+          "status": "passed",
+          "expectedStatus": "passed",
+          "durationMs": 4325,
+          "startedAt": "2026-09-09T06:21:53.709Z",
+          "finishedAt": "2026-09-09T06:21:58.034Z",
+          "error": null,
+          "stdout": [],
+          "stderr": [],
+          "attachments": [],
+          "steps": [
+            {
+              "title": "Before Hooks",
+              "category": "hook",
+              "startTime": "2026-09-09T06:21:53.736Z",
+              "durationMs": 2464,
+              "error": null
+            },
+            {
+              "title": "Navigate",
+              "category": "pw:api",
+              "startTime": "2026-09-09T06:21:56.201Z",
+              "durationMs": 2852,
+              "error": null
+            },
+            {
+              "title": "Expect \"toBeVisible\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:21:59.139Z",
+              "durationMs": 56,
+              "error": null
+            },
+            {
+              "title": "Expect \"toHaveAttribute\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:21:59.196Z",
+              "durationMs": 67,
+              "error": null
+            },
+            {
+              "title": "Click",
+              "category": "pw:api",
+              "startTime": "2026-09-09T06:21:59.264Z",
+              "durationMs": 244,
+              "error": null
+            },
+            {
+              "title": "Expect \"toHaveURL\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:21:59.509Z",
+              "durationMs": 16,
+              "error": null
+            },
+            {
+              "title": "Expect \"toBeVisible\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:21:59.525Z",
+              "durationMs": 30,
+              "error": null
+            },
+            {
+              "title": "Expect \"toBeVisible\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:21:59.557Z",
+              "durationMs": 5,
+              "error": null
+            },
+            {
+              "title": "After Hooks",
+              "category": "hook",
+              "startTime": "2026-09-09T06:21:59.563Z",
+              "durationMs": 38,
+              "error": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ade5fe8c7eda9371a875-9a425864d185445c4037",
+      "title": "Navigate to the Experience section",
+      "fullTitle": [
+        "",
+        "chromium",
+        "header-tabs\\experience.spec.ts",
+        "Header navigation tabs",
+        "Navigate to the Experience section"
+      ],
+      "projectName": "chromium",
+      "browserName": "chromium",
+      "file": "C:\\Users\\MahekPatel\\mcp-qa-learning\\tests\\header-tabs\\experience.spec.ts",
+      "line": 4,
+      "column": 7,
+      "annotations": [],
+      "retries": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "durationMs": 3167,
+      "startedAt": "2026-09-09T06:21:54.523Z",
+      "finishedAt": "2026-09-09T06:21:57.690Z",
+      "error": null,
+      "stdout": [],
+      "stderr": [],
+      "attachments": [],
+      "steps": [
+        {
+          "title": "Before Hooks",
+          "category": "hook",
+          "startTime": "2026-09-09T06:21:54.566Z",
+          "durationMs": 2631,
+          "error": null
+        },
+        {
+          "title": "Navigate",
+          "category": "pw:api",
+          "startTime": "2026-09-09T06:21:57.199Z",
+          "durationMs": 1863,
+          "error": null
+        },
+        {
+          "title": "Expect \"toBeVisible\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:21:59.160Z",
+          "durationMs": 81,
+          "error": null
+        },
+        {
+          "title": "Expect \"toHaveAttribute\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:21:59.242Z",
+          "durationMs": 12,
+          "error": null
+        },
+        {
+          "title": "Click",
+          "category": "pw:api",
+          "startTime": "2026-09-09T06:21:59.255Z",
+          "durationMs": 287,
+          "error": null
+        },
+        {
+          "title": "Expect \"toHaveURL\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:21:59.542Z",
+          "durationMs": 9,
+          "error": null
+        },
+        {
+          "title": "Expect \"toBeVisible\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:21:59.552Z",
+          "durationMs": 6,
+          "error": null
+        },
+        {
+          "title": "Expect \"toBeVisible\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:21:59.572Z",
+          "durationMs": 4,
+          "error": null
+        },
+        {
+          "title": "After Hooks",
+          "category": "hook",
+          "startTime": "2026-09-09T06:21:59.577Z",
+          "durationMs": 39,
+          "error": null
+        }
+      ],
+      "attempts": [
+        {
+          "id": "ade5fe8c7eda9371a875-9a425864d185445c4037",
+          "title": "Navigate to the Experience section",
+          "fullTitle": [
+            "",
+            "chromium",
+            "header-tabs\\experience.spec.ts",
+            "Header navigation tabs",
+            "Navigate to the Experience section"
+          ],
+          "projectName": "chromium",
+          "browserName": "chromium",
+          "file": "C:\\Users\\MahekPatel\\mcp-qa-learning\\tests\\header-tabs\\experience.spec.ts",
+          "line": 4,
+          "column": 7,
+          "annotations": [],
+          "retries": 0,
+          "status": "passed",
+          "expectedStatus": "passed",
+          "durationMs": 3167,
+          "startedAt": "2026-09-09T06:21:54.523Z",
+          "finishedAt": "2026-09-09T06:21:57.690Z",
+          "error": null,
+          "stdout": [],
+          "stderr": [],
+          "attachments": [],
+          "steps": [
+            {
+              "title": "Before Hooks",
+              "category": "hook",
+              "startTime": "2026-09-09T06:21:54.566Z",
+              "durationMs": 2631,
+              "error": null
+            },
+            {
+              "title": "Navigate",
+              "category": "pw:api",
+              "startTime": "2026-09-09T06:21:57.199Z",
+              "durationMs": 1863,
+              "error": null
+            },
+            {
+              "title": "Expect \"toBeVisible\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:21:59.160Z",
+              "durationMs": 81,
+              "error": null
+            },
+            {
+              "title": "Expect \"toHaveAttribute\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:21:59.242Z",
+              "durationMs": 12,
+              "error": null
+            },
+            {
+              "title": "Click",
+              "category": "pw:api",
+              "startTime": "2026-09-09T06:21:59.255Z",
+              "durationMs": 287,
+              "error": null
+            },
+            {
+              "title": "Expect \"toHaveURL\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:21:59.542Z",
+              "durationMs": 9,
+              "error": null
+            },
+            {
+              "title": "Expect \"toBeVisible\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:21:59.552Z",
+              "durationMs": 6,
+              "error": null
+            },
+            {
+              "title": "Expect \"toBeVisible\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:21:59.572Z",
+              "durationMs": 4,
+              "error": null
+            },
+            {
+              "title": "After Hooks",
+              "category": "hook",
+              "startTime": "2026-09-09T06:21:59.577Z",
+              "durationMs": 39,
+              "error": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "71a9aa7a575f0d333c91-301ca9dc64c5ea193d27",
+      "title": "Verify supporting header controls alongside the tabs",
+      "fullTitle": [
+        "",
+        "chromium",
+        "header-tabs\\header-controls.spec.ts",
+        "Header navigation tabs",
+        "Verify supporting header controls alongside the tabs"
+      ],
+      "projectName": "chromium",
+      "browserName": "chromium",
+      "file": "C:\\Users\\MahekPatel\\mcp-qa-learning\\tests\\header-tabs\\header-controls.spec.ts",
+      "line": 4,
+      "column": 7,
+      "annotations": [],
+      "retries": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "durationMs": 5330,
+      "startedAt": "2026-09-09T06:21:53.615Z",
+      "finishedAt": "2026-09-09T06:21:58.945Z",
+      "error": null,
+      "stdout": [],
+      "stderr": [],
+      "attachments": [],
+      "steps": [
+        {
+          "title": "Before Hooks",
+          "category": "hook",
+          "startTime": "2026-09-09T06:21:53.643Z",
+          "durationMs": 1814,
+          "error": null
+        },
+        {
+          "title": "Navigate",
+          "category": "pw:api",
+          "startTime": "2026-09-09T06:21:55.458Z",
+          "durationMs": 3515,
+          "error": null
+        },
+        {
+          "title": "Expect \"toBeVisible\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:21:58.979Z",
+          "durationMs": 80,
+          "error": null
+        },
+        {
+          "title": "Expect \"toHaveAttribute\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:21:59.060Z",
+          "durationMs": 14,
+          "error": null
+        },
+        {
+          "title": "Click",
+          "category": "pw:api",
+          "startTime": "2026-09-09T06:21:59.074Z",
+          "durationMs": 133,
+          "error": null
+        },
+        {
+          "title": "Expect \"toHaveURL\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:21:59.208Z",
+          "durationMs": 26,
+          "error": null
+        },
+        {
+          "title": "Expect \"toBeVisible\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:21:59.235Z",
+          "durationMs": 6,
+          "error": null
+        },
+        {
+          "title": "Click",
+          "category": "pw:api",
+          "startTime": "2026-09-09T06:21:59.242Z",
+          "durationMs": 462,
+          "error": null
+        },
+        {
+          "title": "Expect \"toHaveURL\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:21:59.705Z",
+          "durationMs": 4,
+          "error": null
+        },
+        {
+          "title": "Expect \"toBeVisible\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:21:59.709Z",
+          "durationMs": 11,
+          "error": null
+        },
+        {
+          "title": "Expect \"toBeVisible\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:21:59.721Z",
+          "durationMs": 4,
+          "error": null
+        },
+        {
+          "title": "After Hooks",
+          "category": "hook",
+          "startTime": "2026-09-09T06:21:59.725Z",
+          "durationMs": 29,
+          "error": null
+        }
+      ],
+      "attempts": [
+        {
+          "id": "71a9aa7a575f0d333c91-301ca9dc64c5ea193d27",
+          "title": "Verify supporting header controls alongside the tabs",
+          "fullTitle": [
+            "",
+            "chromium",
+            "header-tabs\\header-controls.spec.ts",
+            "Header navigation tabs",
+            "Verify supporting header controls alongside the tabs"
+          ],
+          "projectName": "chromium",
+          "browserName": "chromium",
+          "file": "C:\\Users\\MahekPatel\\mcp-qa-learning\\tests\\header-tabs\\header-controls.spec.ts",
+          "line": 4,
+          "column": 7,
+          "annotations": [],
+          "retries": 0,
+          "status": "passed",
+          "expectedStatus": "passed",
+          "durationMs": 5330,
+          "startedAt": "2026-09-09T06:21:53.615Z",
+          "finishedAt": "2026-09-09T06:21:58.945Z",
+          "error": null,
+          "stdout": [],
+          "stderr": [],
+          "attachments": [],
+          "steps": [
+            {
+              "title": "Before Hooks",
+              "category": "hook",
+              "startTime": "2026-09-09T06:21:53.643Z",
+              "durationMs": 1814,
+              "error": null
+            },
+            {
+              "title": "Navigate",
+              "category": "pw:api",
+              "startTime": "2026-09-09T06:21:55.458Z",
+              "durationMs": 3515,
+              "error": null
+            },
+            {
+              "title": "Expect \"toBeVisible\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:21:58.979Z",
+              "durationMs": 80,
+              "error": null
+            },
+            {
+              "title": "Expect \"toHaveAttribute\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:21:59.060Z",
+              "durationMs": 14,
+              "error": null
+            },
+            {
+              "title": "Click",
+              "category": "pw:api",
+              "startTime": "2026-09-09T06:21:59.074Z",
+              "durationMs": 133,
+              "error": null
+            },
+            {
+              "title": "Expect \"toHaveURL\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:21:59.208Z",
+              "durationMs": 26,
+              "error": null
+            },
+            {
+              "title": "Expect \"toBeVisible\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:21:59.235Z",
+              "durationMs": 6,
+              "error": null
+            },
+            {
+              "title": "Click",
+              "category": "pw:api",
+              "startTime": "2026-09-09T06:21:59.242Z",
+              "durationMs": 462,
+              "error": null
+            },
+            {
+              "title": "Expect \"toHaveURL\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:21:59.705Z",
+              "durationMs": 4,
+              "error": null
+            },
+            {
+              "title": "Expect \"toBeVisible\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:21:59.709Z",
+              "durationMs": 11,
+              "error": null
+            },
+            {
+              "title": "Expect \"toBeVisible\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:21:59.721Z",
+              "durationMs": 4,
+              "error": null
+            },
+            {
+              "title": "After Hooks",
+              "category": "hook",
+              "startTime": "2026-09-09T06:21:59.725Z",
+              "durationMs": 29,
+              "error": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1e525e267ead6d26915a-ca14d56f97e334d7168f",
+      "title": "Navigate to the Contact section from the header",
+      "fullTitle": [
+        "",
+        "chromium",
+        "header-tabs\\contact.spec.ts",
+        "Header navigation tabs",
+        "Navigate to the Contact section from the header"
+      ],
+      "projectName": "chromium",
+      "browserName": "chromium",
+      "file": "C:\\Users\\MahekPatel\\mcp-qa-learning\\tests\\header-tabs\\contact.spec.ts",
+      "line": 4,
+      "column": 7,
+      "annotations": [],
+      "retries": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "durationMs": 3741,
+      "startedAt": "2026-09-09T06:21:54.033Z",
+      "finishedAt": "2026-09-09T06:21:57.774Z",
+      "error": null,
+      "stdout": [],
+      "stderr": [],
+      "attachments": [],
+      "steps": [
+        {
+          "title": "Before Hooks",
+          "category": "hook",
+          "startTime": "2026-09-09T06:21:54.070Z",
+          "durationMs": 2901,
+          "error": null
+        },
+        {
+          "title": "Navigate",
+          "category": "pw:api",
+          "startTime": "2026-09-09T06:21:56.972Z",
+          "durationMs": 2107,
+          "error": null
+        },
+        {
+          "title": "Expect \"toBeVisible\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:21:59.287Z",
+          "durationMs": 35,
+          "error": null
+        },
+        {
+          "title": "Expect \"toHaveAttribute\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:21:59.323Z",
+          "durationMs": 4,
+          "error": null
+        },
+        {
+          "title": "Click",
+          "category": "pw:api",
+          "startTime": "2026-09-09T06:21:59.328Z",
+          "durationMs": 378,
+          "error": null
+        },
+        {
+          "title": "Expect \"toHaveURL\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:21:59.706Z",
+          "durationMs": 6,
+          "error": null
+        },
+        {
+          "title": "Expect \"toBeVisible\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:21:59.712Z",
+          "durationMs": 9,
+          "error": null
+        },
+        {
+          "title": "Expect \"toBeVisible\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:21:59.722Z",
+          "durationMs": 4,
+          "error": null
+        },
+        {
+          "title": "After Hooks",
+          "category": "hook",
+          "startTime": "2026-09-09T06:21:59.726Z",
+          "durationMs": 49,
+          "error": null
+        }
+      ],
+      "attempts": [
+        {
+          "id": "1e525e267ead6d26915a-ca14d56f97e334d7168f",
+          "title": "Navigate to the Contact section from the header",
+          "fullTitle": [
+            "",
+            "chromium",
+            "header-tabs\\contact.spec.ts",
+            "Header navigation tabs",
+            "Navigate to the Contact section from the header"
+          ],
+          "projectName": "chromium",
+          "browserName": "chromium",
+          "file": "C:\\Users\\MahekPatel\\mcp-qa-learning\\tests\\header-tabs\\contact.spec.ts",
+          "line": 4,
+          "column": 7,
+          "annotations": [],
+          "retries": 0,
+          "status": "passed",
+          "expectedStatus": "passed",
+          "durationMs": 3741,
+          "startedAt": "2026-09-09T06:21:54.033Z",
+          "finishedAt": "2026-09-09T06:21:57.774Z",
+          "error": null,
+          "stdout": [],
+          "stderr": [],
+          "attachments": [],
+          "steps": [
+            {
+              "title": "Before Hooks",
+              "category": "hook",
+              "startTime": "2026-09-09T06:21:54.070Z",
+              "durationMs": 2901,
+              "error": null
+            },
+            {
+              "title": "Navigate",
+              "category": "pw:api",
+              "startTime": "2026-09-09T06:21:56.972Z",
+              "durationMs": 2107,
+              "error": null
+            },
+            {
+              "title": "Expect \"toBeVisible\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:21:59.287Z",
+              "durationMs": 35,
+              "error": null
+            },
+            {
+              "title": "Expect \"toHaveAttribute\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:21:59.323Z",
+              "durationMs": 4,
+              "error": null
+            },
+            {
+              "title": "Click",
+              "category": "pw:api",
+              "startTime": "2026-09-09T06:21:59.328Z",
+              "durationMs": 378,
+              "error": null
+            },
+            {
+              "title": "Expect \"toHaveURL\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:21:59.706Z",
+              "durationMs": 6,
+              "error": null
+            },
+            {
+              "title": "Expect \"toBeVisible\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:21:59.712Z",
+              "durationMs": 9,
+              "error": null
+            },
+            {
+              "title": "Expect \"toBeVisible\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:21:59.722Z",
+              "durationMs": 4,
+              "error": null
+            },
+            {
+              "title": "After Hooks",
+              "category": "hook",
+              "startTime": "2026-09-09T06:21:59.726Z",
+              "durationMs": 49,
+              "error": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "11ceb7af692008938f3b-e93327a24cf4dbee4058",
+      "title": "seed",
+      "fullTitle": [
+        "",
+        "chromium",
+        "seed.spec.ts",
+        "Test group",
+        "seed"
+      ],
+      "projectName": "chromium",
+      "browserName": "chromium",
+      "file": "C:\\Users\\MahekPatel\\mcp-qa-learning\\tests\\seed.spec.ts",
+      "line": 4,
+      "column": 7,
+      "annotations": [],
+      "retries": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "durationMs": 535,
+      "startedAt": "2026-09-09T06:21:59.675Z",
+      "finishedAt": "2026-09-09T06:22:00.210Z",
+      "error": null,
+      "stdout": [],
+      "stderr": [],
+      "attachments": [],
+      "steps": [
+        {
+          "title": "Before Hooks",
+          "category": "hook",
+          "startTime": "2026-09-09T06:21:59.678Z",
+          "durationMs": 526,
+          "error": null
+        },
+        {
+          "title": "After Hooks",
+          "category": "hook",
+          "startTime": "2026-09-09T06:22:00.204Z",
+          "durationMs": 18,
+          "error": null
+        }
+      ],
+      "attempts": [
+        {
+          "id": "11ceb7af692008938f3b-e93327a24cf4dbee4058",
+          "title": "seed",
+          "fullTitle": [
+            "",
+            "chromium",
+            "seed.spec.ts",
+            "Test group",
+            "seed"
+          ],
+          "projectName": "chromium",
+          "browserName": "chromium",
+          "file": "C:\\Users\\MahekPatel\\mcp-qa-learning\\tests\\seed.spec.ts",
+          "line": 4,
+          "column": 7,
+          "annotations": [],
+          "retries": 0,
+          "status": "passed",
+          "expectedStatus": "passed",
+          "durationMs": 535,
+          "startedAt": "2026-09-09T06:21:59.675Z",
+          "finishedAt": "2026-09-09T06:22:00.210Z",
+          "error": null,
+          "stdout": [],
+          "stderr": [],
+          "attachments": [],
+          "steps": [
+            {
+              "title": "Before Hooks",
+              "category": "hook",
+              "startTime": "2026-09-09T06:21:59.678Z",
+              "durationMs": 526,
+              "error": null
+            },
+            {
+              "title": "After Hooks",
+              "category": "hook",
+              "startTime": "2026-09-09T06:22:00.204Z",
+              "durationMs": 18,
+              "error": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "78f5f2f5d41e33064943-c0ead3883a00f875d5aa",
+      "title": "Navigate to the QA Lab section",
+      "fullTitle": [
+        "",
+        "chromium",
+        "header-tabs\\qa-lab.spec.ts",
+        "Header navigation tabs",
+        "Navigate to the QA Lab section"
+      ],
+      "projectName": "chromium",
+      "browserName": "chromium",
+      "file": "C:\\Users\\MahekPatel\\mcp-qa-learning\\tests\\header-tabs\\qa-lab.spec.ts",
+      "line": 4,
+      "column": 7,
+      "annotations": [],
+      "retries": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "durationMs": 2889,
+      "startedAt": "2026-09-09T06:21:58.721Z",
+      "finishedAt": "2026-09-09T06:22:01.610Z",
+      "error": null,
+      "stdout": [],
+      "stderr": [],
+      "attachments": [],
+      "steps": [
+        {
+          "title": "Before Hooks",
+          "category": "hook",
+          "startTime": "2026-09-09T06:21:58.723Z",
+          "durationMs": 300,
+          "error": null
+        },
+        {
+          "title": "Navigate",
+          "category": "pw:api",
+          "startTime": "2026-09-09T06:21:59.023Z",
+          "durationMs": 2401,
+          "error": null
+        },
+        {
+          "title": "Expect \"toBeVisible\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:22:01.424Z",
+          "durationMs": 63,
+          "error": null
+        },
+        {
+          "title": "Expect \"toHaveAttribute\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:22:01.488Z",
+          "durationMs": 7,
+          "error": null
+        },
+        {
+          "title": "Click",
+          "category": "pw:api",
+          "startTime": "2026-09-09T06:22:01.495Z",
+          "durationMs": 75,
+          "error": null
+        },
+        {
+          "title": "Expect \"toHaveURL\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:22:01.571Z",
+          "durationMs": 5,
+          "error": null
+        },
+        {
+          "title": "Expect \"toBeVisible\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:22:01.577Z",
+          "durationMs": 6,
+          "error": null
+        },
+        {
+          "title": "Expect \"toBeVisible\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:22:01.584Z",
+          "durationMs": 3,
+          "error": null
+        },
+        {
+          "title": "Evaluate",
+          "category": "pw:api",
+          "startTime": "2026-09-09T06:22:01.588Z",
+          "durationMs": 3,
+          "error": null
+        },
+        {
+          "title": "Expect \"toBeLessThanOrEqual\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:22:01.591Z",
+          "durationMs": 0,
+          "error": null
+        },
+        {
+          "title": "After Hooks",
+          "category": "hook",
+          "startTime": "2026-09-09T06:22:01.592Z",
+          "durationMs": 33,
+          "error": null
+        }
+      ],
+      "attempts": [
+        {
+          "id": "78f5f2f5d41e33064943-c0ead3883a00f875d5aa",
+          "title": "Navigate to the QA Lab section",
+          "fullTitle": [
+            "",
+            "chromium",
+            "header-tabs\\qa-lab.spec.ts",
+            "Header navigation tabs",
+            "Navigate to the QA Lab section"
+          ],
+          "projectName": "chromium",
+          "browserName": "chromium",
+          "file": "C:\\Users\\MahekPatel\\mcp-qa-learning\\tests\\header-tabs\\qa-lab.spec.ts",
+          "line": 4,
+          "column": 7,
+          "annotations": [],
+          "retries": 0,
+          "status": "passed",
+          "expectedStatus": "passed",
+          "durationMs": 2889,
+          "startedAt": "2026-09-09T06:21:58.721Z",
+          "finishedAt": "2026-09-09T06:22:01.610Z",
+          "error": null,
+          "stdout": [],
+          "stderr": [],
+          "attachments": [],
+          "steps": [
+            {
+              "title": "Before Hooks",
+              "category": "hook",
+              "startTime": "2026-09-09T06:21:58.723Z",
+              "durationMs": 300,
+              "error": null
+            },
+            {
+              "title": "Navigate",
+              "category": "pw:api",
+              "startTime": "2026-09-09T06:21:59.023Z",
+              "durationMs": 2401,
+              "error": null
+            },
+            {
+              "title": "Expect \"toBeVisible\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:22:01.424Z",
+              "durationMs": 63,
+              "error": null
+            },
+            {
+              "title": "Expect \"toHaveAttribute\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:22:01.488Z",
+              "durationMs": 7,
+              "error": null
+            },
+            {
+              "title": "Click",
+              "category": "pw:api",
+              "startTime": "2026-09-09T06:22:01.495Z",
+              "durationMs": 75,
+              "error": null
+            },
+            {
+              "title": "Expect \"toHaveURL\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:22:01.571Z",
+              "durationMs": 5,
+              "error": null
+            },
+            {
+              "title": "Expect \"toBeVisible\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:22:01.577Z",
+              "durationMs": 6,
+              "error": null
+            },
+            {
+              "title": "Expect \"toBeVisible\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:22:01.584Z",
+              "durationMs": 3,
+              "error": null
+            },
+            {
+              "title": "Evaluate",
+              "category": "pw:api",
+              "startTime": "2026-09-09T06:22:01.588Z",
+              "durationMs": 3,
+              "error": null
+            },
+            {
+              "title": "Expect \"toBeLessThanOrEqual\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:22:01.591Z",
+              "durationMs": 0,
+              "error": null
+            },
+            {
+              "title": "After Hooks",
+              "category": "hook",
+              "startTime": "2026-09-09T06:22:01.592Z",
+              "durationMs": 33,
+              "error": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02ab98343afe65a6ef69-cd77ea82e82eeda4c1e6",
+      "title": "Navigate to the Skills section",
+      "fullTitle": [
+        "",
+        "chromium",
+        "header-tabs\\skills.spec.ts",
+        "Header navigation tabs",
+        "Navigate to the Skills section"
+      ],
+      "projectName": "chromium",
+      "browserName": "chromium",
+      "file": "C:\\Users\\MahekPatel\\mcp-qa-learning\\tests\\header-tabs\\skills.spec.ts",
+      "line": 4,
+      "column": 7,
+      "annotations": [],
+      "retries": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "durationMs": 2298,
+      "startedAt": "2026-09-09T06:21:59.424Z",
+      "finishedAt": "2026-09-09T06:22:01.722Z",
+      "error": null,
+      "stdout": [],
+      "stderr": [],
+      "attachments": [],
+      "steps": [
+        {
+          "title": "Before Hooks",
+          "category": "hook",
+          "startTime": "2026-09-09T06:21:59.429Z",
+          "durationMs": 777,
+          "error": null
+        },
+        {
+          "title": "Navigate",
+          "category": "pw:api",
+          "startTime": "2026-09-09T06:22:00.206Z",
+          "durationMs": 1238,
+          "error": null
+        },
+        {
+          "title": "Expect \"toBeVisible\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:22:01.444Z",
+          "durationMs": 68,
+          "error": null
+        },
+        {
+          "title": "Expect \"toHaveAttribute\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:22:01.512Z",
+          "durationMs": 10,
+          "error": null
+        },
+        {
+          "title": "Click",
+          "category": "pw:api",
+          "startTime": "2026-09-09T06:22:01.523Z",
+          "durationMs": 115,
+          "error": null
+        },
+        {
+          "title": "Expect \"toHaveURL\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:22:01.639Z",
+          "durationMs": 19,
+          "error": null
+        },
+        {
+          "title": "Expect \"toBeVisible\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:22:01.659Z",
+          "durationMs": 5,
+          "error": null
+        },
+        {
+          "title": "Evaluate",
+          "category": "pw:api",
+          "startTime": "2026-09-09T06:22:01.667Z",
+          "durationMs": 59,
+          "error": null
+        },
+        {
+          "title": "Expect \"toBeLessThanOrEqual\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:22:01.726Z",
+          "durationMs": 0,
+          "error": null
+        },
+        {
+          "title": "After Hooks",
+          "category": "hook",
+          "startTime": "2026-09-09T06:22:01.726Z",
+          "durationMs": 25,
+          "error": null
+        }
+      ],
+      "attempts": [
+        {
+          "id": "02ab98343afe65a6ef69-cd77ea82e82eeda4c1e6",
+          "title": "Navigate to the Skills section",
+          "fullTitle": [
+            "",
+            "chromium",
+            "header-tabs\\skills.spec.ts",
+            "Header navigation tabs",
+            "Navigate to the Skills section"
+          ],
+          "projectName": "chromium",
+          "browserName": "chromium",
+          "file": "C:\\Users\\MahekPatel\\mcp-qa-learning\\tests\\header-tabs\\skills.spec.ts",
+          "line": 4,
+          "column": 7,
+          "annotations": [],
+          "retries": 0,
+          "status": "passed",
+          "expectedStatus": "passed",
+          "durationMs": 2298,
+          "startedAt": "2026-09-09T06:21:59.424Z",
+          "finishedAt": "2026-09-09T06:22:01.722Z",
+          "error": null,
+          "stdout": [],
+          "stderr": [],
+          "attachments": [],
+          "steps": [
+            {
+              "title": "Before Hooks",
+              "category": "hook",
+              "startTime": "2026-09-09T06:21:59.429Z",
+              "durationMs": 777,
+              "error": null
+            },
+            {
+              "title": "Navigate",
+              "category": "pw:api",
+              "startTime": "2026-09-09T06:22:00.206Z",
+              "durationMs": 1238,
+              "error": null
+            },
+            {
+              "title": "Expect \"toBeVisible\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:22:01.444Z",
+              "durationMs": 68,
+              "error": null
+            },
+            {
+              "title": "Expect \"toHaveAttribute\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:22:01.512Z",
+              "durationMs": 10,
+              "error": null
+            },
+            {
+              "title": "Click",
+              "category": "pw:api",
+              "startTime": "2026-09-09T06:22:01.523Z",
+              "durationMs": 115,
+              "error": null
+            },
+            {
+              "title": "Expect \"toHaveURL\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:22:01.639Z",
+              "durationMs": 19,
+              "error": null
+            },
+            {
+              "title": "Expect \"toBeVisible\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:22:01.659Z",
+              "durationMs": 5,
+              "error": null
+            },
+            {
+              "title": "Evaluate",
+              "category": "pw:api",
+              "startTime": "2026-09-09T06:22:01.667Z",
+              "durationMs": 59,
+              "error": null
+            },
+            {
+              "title": "Expect \"toBeLessThanOrEqual\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:22:01.726Z",
+              "durationMs": 0,
+              "error": null
+            },
+            {
+              "title": "After Hooks",
+              "category": "hook",
+              "startTime": "2026-09-09T06:22:01.726Z",
+              "durationMs": 25,
+              "error": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d318381359a9b96acb1e-d8de856f6958560c4ee9",
+      "title": "homepage supports the core portfolio journey",
+      "fullTitle": [
+        "",
+        "chromium",
+        "home.spec.ts",
+        "homepage supports the core portfolio journey"
+      ],
+      "projectName": "chromium",
+      "browserName": "chromium",
+      "file": "C:\\Users\\MahekPatel\\mcp-qa-learning\\tests\\home.spec.ts",
+      "line": 3,
+      "column": 5,
+      "annotations": [],
+      "retries": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "durationMs": 3675,
+      "startedAt": "2026-09-09T06:21:59.665Z",
+      "finishedAt": "2026-09-09T06:22:03.340Z",
+      "error": null,
+      "stdout": [],
+      "stderr": [],
+      "attachments": [],
+      "steps": [
+        {
+          "title": "Before Hooks",
+          "category": "hook",
+          "startTime": "2026-09-09T06:21:59.668Z",
+          "durationMs": 583,
+          "error": null
+        },
+        {
+          "title": "Navigate",
+          "category": "pw:api",
+          "startTime": "2026-09-09T06:22:00.253Z",
+          "durationMs": 1198,
+          "error": null
+        },
+        {
+          "title": "Expect \"toHaveTitle\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:22:01.452Z",
+          "durationMs": 57,
+          "error": null
+        },
+        {
+          "title": "Expect \"toBeVisible\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:22:01.510Z",
+          "durationMs": 10,
+          "error": null
+        },
+        {
+          "title": "Click",
+          "category": "pw:api",
+          "startTime": "2026-09-09T06:22:01.521Z",
+          "durationMs": 120,
+          "error": null
+        },
+        {
+          "title": "Expect \"toHaveURL\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:22:01.642Z",
+          "durationMs": 11,
+          "error": null
+        },
+        {
+          "title": "Click",
+          "category": "pw:api",
+          "startTime": "2026-09-09T06:22:01.654Z",
+          "durationMs": 1575,
+          "error": null
+        },
+        {
+          "title": "Expect \"toBeVisible\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:22:03.230Z",
+          "durationMs": 11,
+          "error": null
+        },
+        {
+          "title": "Expect \"toHaveCount\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:22:03.242Z",
+          "durationMs": 4,
+          "error": null
+        },
+        {
+          "title": "Click",
+          "category": "pw:api",
+          "startTime": "2026-09-09T06:22:03.247Z",
+          "durationMs": 83,
+          "error": null
+        },
+        {
+          "title": "Expect \"toHaveClass\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:22:03.331Z",
+          "durationMs": 4,
+          "error": null
+        },
+        {
+          "title": "After Hooks",
+          "category": "hook",
+          "startTime": "2026-09-09T06:22:03.336Z",
+          "durationMs": 16,
+          "error": null
+        }
+      ],
+      "attempts": [
+        {
+          "id": "d318381359a9b96acb1e-d8de856f6958560c4ee9",
+          "title": "homepage supports the core portfolio journey",
+          "fullTitle": [
+            "",
+            "chromium",
+            "home.spec.ts",
+            "homepage supports the core portfolio journey"
+          ],
+          "projectName": "chromium",
+          "browserName": "chromium",
+          "file": "C:\\Users\\MahekPatel\\mcp-qa-learning\\tests\\home.spec.ts",
+          "line": 3,
+          "column": 5,
+          "annotations": [],
+          "retries": 0,
+          "status": "passed",
+          "expectedStatus": "passed",
+          "durationMs": 3675,
+          "startedAt": "2026-09-09T06:21:59.665Z",
+          "finishedAt": "2026-09-09T06:22:03.340Z",
+          "error": null,
+          "stdout": [],
+          "stderr": [],
+          "attachments": [],
+          "steps": [
+            {
+              "title": "Before Hooks",
+              "category": "hook",
+              "startTime": "2026-09-09T06:21:59.668Z",
+              "durationMs": 583,
+              "error": null
+            },
+            {
+              "title": "Navigate",
+              "category": "pw:api",
+              "startTime": "2026-09-09T06:22:00.253Z",
+              "durationMs": 1198,
+              "error": null
+            },
+            {
+              "title": "Expect \"toHaveTitle\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:22:01.452Z",
+              "durationMs": 57,
+              "error": null
+            },
+            {
+              "title": "Expect \"toBeVisible\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:22:01.510Z",
+              "durationMs": 10,
+              "error": null
+            },
+            {
+              "title": "Click",
+              "category": "pw:api",
+              "startTime": "2026-09-09T06:22:01.521Z",
+              "durationMs": 120,
+              "error": null
+            },
+            {
+              "title": "Expect \"toHaveURL\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:22:01.642Z",
+              "durationMs": 11,
+              "error": null
+            },
+            {
+              "title": "Click",
+              "category": "pw:api",
+              "startTime": "2026-09-09T06:22:01.654Z",
+              "durationMs": 1575,
+              "error": null
+            },
+            {
+              "title": "Expect \"toBeVisible\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:22:03.230Z",
+              "durationMs": 11,
+              "error": null
+            },
+            {
+              "title": "Expect \"toHaveCount\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:22:03.242Z",
+              "durationMs": 4,
+              "error": null
+            },
+            {
+              "title": "Click",
+              "category": "pw:api",
+              "startTime": "2026-09-09T06:22:03.247Z",
+              "durationMs": 83,
+              "error": null
+            },
+            {
+              "title": "Expect \"toHaveClass\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:22:03.331Z",
+              "durationMs": 4,
+              "error": null
+            },
+            {
+              "title": "After Hooks",
+              "category": "hook",
+              "startTime": "2026-09-09T06:22:03.336Z",
+              "durationMs": 16,
+              "error": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d318381359a9b96acb1e-5216233f7adbb1a8ce78",
+      "title": "mobile navigation opens and closes",
+      "fullTitle": [
+        "",
+        "chromium",
+        "home.spec.ts",
+        "mobile navigation opens and closes"
+      ],
+      "projectName": "chromium",
+      "browserName": "chromium",
+      "file": "C:\\Users\\MahekPatel\\mcp-qa-learning\\tests\\home.spec.ts",
+      "line": 18,
+      "column": 5,
+      "annotations": [],
+      "retries": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "durationMs": 1416,
+      "startedAt": "2026-09-09T06:22:03.352Z",
+      "finishedAt": "2026-09-09T06:22:04.768Z",
+      "error": null,
+      "stdout": [],
+      "stderr": [],
+      "attachments": [],
+      "steps": [
+        {
+          "title": "Before Hooks",
+          "category": "hook",
+          "startTime": "2026-09-09T06:22:03.355Z",
+          "durationMs": 283,
+          "error": null
+        },
+        {
+          "title": "Set viewport size",
+          "category": "pw:api",
+          "startTime": "2026-09-09T06:22:03.639Z",
+          "durationMs": 8,
+          "error": null
+        },
+        {
+          "title": "Navigate",
+          "category": "pw:api",
+          "startTime": "2026-09-09T06:22:03.648Z",
+          "durationMs": 897,
+          "error": null
+        },
+        {
+          "title": "Click",
+          "category": "pw:api",
+          "startTime": "2026-09-09T06:22:04.546Z",
+          "durationMs": 142,
+          "error": null
+        },
+        {
+          "title": "Expect \"toBeVisible\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:22:04.688Z",
+          "durationMs": 5,
+          "error": null
+        },
+        {
+          "title": "Click",
+          "category": "pw:api",
+          "startTime": "2026-09-09T06:22:04.694Z",
+          "durationMs": 67,
+          "error": null
+        },
+        {
+          "title": "Expect \"toBeHidden\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:22:04.761Z",
+          "durationMs": 3,
+          "error": null
+        },
+        {
+          "title": "After Hooks",
+          "category": "hook",
+          "startTime": "2026-09-09T06:22:04.764Z",
+          "durationMs": 14,
+          "error": null
+        }
+      ],
+      "attempts": [
+        {
+          "id": "d318381359a9b96acb1e-5216233f7adbb1a8ce78",
+          "title": "mobile navigation opens and closes",
+          "fullTitle": [
+            "",
+            "chromium",
+            "home.spec.ts",
+            "mobile navigation opens and closes"
+          ],
+          "projectName": "chromium",
+          "browserName": "chromium",
+          "file": "C:\\Users\\MahekPatel\\mcp-qa-learning\\tests\\home.spec.ts",
+          "line": 18,
+          "column": 5,
+          "annotations": [],
+          "retries": 0,
+          "status": "passed",
+          "expectedStatus": "passed",
+          "durationMs": 1416,
+          "startedAt": "2026-09-09T06:22:03.352Z",
+          "finishedAt": "2026-09-09T06:22:04.768Z",
+          "error": null,
+          "stdout": [],
+          "stderr": [],
+          "attachments": [],
+          "steps": [
+            {
+              "title": "Before Hooks",
+              "category": "hook",
+              "startTime": "2026-09-09T06:22:03.355Z",
+              "durationMs": 283,
+              "error": null
+            },
+            {
+              "title": "Set viewport size",
+              "category": "pw:api",
+              "startTime": "2026-09-09T06:22:03.639Z",
+              "durationMs": 8,
+              "error": null
+            },
+            {
+              "title": "Navigate",
+              "category": "pw:api",
+              "startTime": "2026-09-09T06:22:03.648Z",
+              "durationMs": 897,
+              "error": null
+            },
+            {
+              "title": "Click",
+              "category": "pw:api",
+              "startTime": "2026-09-09T06:22:04.546Z",
+              "durationMs": 142,
+              "error": null
+            },
+            {
+              "title": "Expect \"toBeVisible\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:22:04.688Z",
+              "durationMs": 5,
+              "error": null
+            },
+            {
+              "title": "Click",
+              "category": "pw:api",
+              "startTime": "2026-09-09T06:22:04.694Z",
+              "durationMs": 67,
+              "error": null
+            },
+            {
+              "title": "Expect \"toBeHidden\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:22:04.761Z",
+              "durationMs": 3,
+              "error": null
+            },
+            {
+              "title": "After Hooks",
+              "category": "hook",
+              "startTime": "2026-09-09T06:22:04.764Z",
+              "durationMs": 14,
+              "error": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d318381359a9b96acb1e-cc90de263652a8e074d5",
+      "title": "mobile layout has no horizontal overflow and supports reduced motion",
+      "fullTitle": [
+        "",
+        "chromium",
+        "home.spec.ts",
+        "mobile layout has no horizontal overflow and supports reduced motion"
+      ],
+      "projectName": "chromium",
+      "browserName": "chromium",
+      "file": "C:\\Users\\MahekPatel\\mcp-qa-learning\\tests\\home.spec.ts",
+      "line": 27,
+      "column": 5,
+      "annotations": [],
+      "retries": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "durationMs": 1029,
+      "startedAt": "2026-09-09T06:22:04.778Z",
+      "finishedAt": "2026-09-09T06:22:05.807Z",
+      "error": null,
+      "stdout": [],
+      "stderr": [],
+      "attachments": [],
+      "steps": [
+        {
+          "title": "Before Hooks",
+          "category": "hook",
+          "startTime": "2026-09-09T06:22:04.779Z",
+          "durationMs": 216,
+          "error": null
+        },
+        {
+          "title": "Set viewport size",
+          "category": "pw:api",
+          "startTime": "2026-09-09T06:22:04.995Z",
+          "durationMs": 9,
+          "error": null
+        },
+        {
+          "title": "Emulate media",
+          "category": "pw:api",
+          "startTime": "2026-09-09T06:22:05.005Z",
+          "durationMs": 2,
+          "error": null
+        },
+        {
+          "title": "Navigate",
+          "category": "pw:api",
+          "startTime": "2026-09-09T06:22:05.007Z",
+          "durationMs": 724,
+          "error": null
+        },
+        {
+          "title": "Expect \"toBeVisible\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:22:05.731Z",
+          "durationMs": 54,
+          "error": null
+        },
+        {
+          "title": "Evaluate",
+          "category": "pw:api",
+          "startTime": "2026-09-09T06:22:05.786Z",
+          "durationMs": 10,
+          "error": null
+        },
+        {
+          "title": "Expect \"toBeLessThanOrEqual\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:22:05.797Z",
+          "durationMs": 0,
+          "error": null
+        },
+        {
+          "title": "After Hooks",
+          "category": "hook",
+          "startTime": "2026-09-09T06:22:05.798Z",
+          "durationMs": 21,
+          "error": null
+        }
+      ],
+      "attempts": [
+        {
+          "id": "d318381359a9b96acb1e-cc90de263652a8e074d5",
+          "title": "mobile layout has no horizontal overflow and supports reduced motion",
+          "fullTitle": [
+            "",
+            "chromium",
+            "home.spec.ts",
+            "mobile layout has no horizontal overflow and supports reduced motion"
+          ],
+          "projectName": "chromium",
+          "browserName": "chromium",
+          "file": "C:\\Users\\MahekPatel\\mcp-qa-learning\\tests\\home.spec.ts",
+          "line": 27,
+          "column": 5,
+          "annotations": [],
+          "retries": 0,
+          "status": "passed",
+          "expectedStatus": "passed",
+          "durationMs": 1029,
+          "startedAt": "2026-09-09T06:22:04.778Z",
+          "finishedAt": "2026-09-09T06:22:05.807Z",
+          "error": null,
+          "stdout": [],
+          "stderr": [],
+          "attachments": [],
+          "steps": [
+            {
+              "title": "Before Hooks",
+              "category": "hook",
+              "startTime": "2026-09-09T06:22:04.779Z",
+              "durationMs": 216,
+              "error": null
+            },
+            {
+              "title": "Set viewport size",
+              "category": "pw:api",
+              "startTime": "2026-09-09T06:22:04.995Z",
+              "durationMs": 9,
+              "error": null
+            },
+            {
+              "title": "Emulate media",
+              "category": "pw:api",
+              "startTime": "2026-09-09T06:22:05.005Z",
+              "durationMs": 2,
+              "error": null
+            },
+            {
+              "title": "Navigate",
+              "category": "pw:api",
+              "startTime": "2026-09-09T06:22:05.007Z",
+              "durationMs": 724,
+              "error": null
+            },
+            {
+              "title": "Expect \"toBeVisible\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:22:05.731Z",
+              "durationMs": 54,
+              "error": null
+            },
+            {
+              "title": "Evaluate",
+              "category": "pw:api",
+              "startTime": "2026-09-09T06:22:05.786Z",
+              "durationMs": 10,
+              "error": null
+            },
+            {
+              "title": "Expect \"toBeLessThanOrEqual\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:22:05.797Z",
+              "durationMs": 0,
+              "error": null
+            },
+            {
+              "title": "After Hooks",
+              "category": "hook",
+              "startTime": "2026-09-09T06:22:05.798Z",
+              "durationMs": 21,
+              "error": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "af9ad73858c9d3830313-4b28a2f7353068583914",
+      "title": "Use every header tab through the mobile menu",
+      "fullTitle": [
+        "",
+        "chromium",
+        "header-tabs\\mobile-menu.spec.ts",
+        "Header navigation tabs",
+        "Use every header tab through the mobile menu"
+      ],
+      "projectName": "chromium",
+      "browserName": "chromium",
+      "file": "C:\\Users\\MahekPatel\\mcp-qa-learning\\tests\\header-tabs\\mobile-menu.spec.ts",
+      "line": 4,
+      "column": 7,
+      "annotations": [],
+      "retries": 0,
+      "status": "failed",
+      "expectedStatus": "passed",
+      "durationMs": 18125,
+      "startedAt": "2026-09-09T06:21:53.625Z",
+      "finishedAt": "2026-09-09T06:22:11.750Z",
+      "error": {
+        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('button', { name: 'Open menus' })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('button', { name: 'Open menus' }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('button', { name: 'Open menus' })\u001b[22m\n",
+        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('button', { name: 'Open menus' })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('button', { name: 'Open menus' }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('button', { name: 'Open menus' })\u001b[22m\n\n    at C:\\Users\\MahekPatel\\mcp-qa-learning\\tests\\header-tabs\\mobile-menu.spec.ts:43:68",
+        "location": {
+          "file": "C:\\Users\\MahekPatel\\mcp-qa-learning\\tests\\header-tabs\\mobile-menu.spec.ts",
+          "column": 68,
+          "line": 43
+        },
+        "snippet": "\u001b[0m \u001b[90m 41 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m\"button\"\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m\"Open menu\"\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 42 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mkeyboard\u001b[33m.\u001b[39mpress(\u001b[32m\"Escape\"\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 43 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m\"button\"\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m\"Open menus\"\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 44 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 45 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 46 |\u001b[39m\u001b[0m"
+      },
+      "stdout": [],
+      "stderr": [],
+      "attachments": [],
+      "steps": [
+        {
+          "title": "Before Hooks",
+          "category": "hook",
+          "startTime": "2026-09-09T06:21:53.664Z",
+          "durationMs": 1730,
+          "error": null
+        },
+        {
+          "title": "Set viewport size",
+          "category": "pw:api",
+          "startTime": "2026-09-09T06:21:55.395Z",
+          "durationMs": 7,
+          "error": null
+        },
+        {
+          "title": "Navigate",
+          "category": "pw:api",
+          "startTime": "2026-09-09T06:21:55.403Z",
+          "durationMs": 3559,
+          "error": null
+        },
+        {
+          "title": "Expect \"toBeVisible\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:21:58.971Z",
+          "durationMs": 72,
+          "error": null
+        },
+        {
+          "title": "Click",
+          "category": "pw:api",
+          "startTime": "2026-09-09T06:21:59.044Z",
+          "durationMs": 192,
+          "error": null
+        },
+        {
+          "title": "Expect \"toHaveAttribute\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:21:59.237Z",
+          "durationMs": 6,
+          "error": null
+        },
+        {
+          "title": "Expect \"toBeVisible\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:21:59.244Z",
+          "durationMs": 9,
+          "error": null
+        },
+        {
+          "title": "Expect \"toBeVisible\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:21:59.253Z",
+          "durationMs": 8,
+          "error": null
+        },
+        {
+          "title": "Expect \"toBeVisible\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:21:59.261Z",
+          "durationMs": 3,
+          "error": null
+        },
+        {
+          "title": "Expect \"toBeVisible\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:21:59.265Z",
+          "durationMs": 12,
+          "error": null
+        },
+        {
+          "title": "Expect \"toBeVisible\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:21:59.278Z",
+          "durationMs": 15,
+          "error": null
+        },
+        {
+          "title": "Expect \"toBeVisible\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:21:59.294Z",
+          "durationMs": 10,
+          "error": null
+        },
+        {
+          "title": "Navigate",
+          "category": "pw:api",
+          "startTime": "2026-09-09T06:21:59.305Z",
+          "durationMs": 2103,
+          "error": null
+        },
+        {
+          "title": "Click",
+          "category": "pw:api",
+          "startTime": "2026-09-09T06:22:01.409Z",
+          "durationMs": 211,
+          "error": null
+        },
+        {
+          "title": "Click",
+          "category": "pw:api",
+          "startTime": "2026-09-09T06:22:01.621Z",
+          "durationMs": 99,
+          "error": null
+        },
+        {
+          "title": "Expect \"toHaveURL\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:22:01.720Z",
+          "durationMs": 5,
+          "error": null
+        },
+        {
+          "title": "Evaluate",
+          "category": "pw:api",
+          "startTime": "2026-09-09T06:22:01.726Z",
+          "durationMs": 3,
+          "error": null
+        },
+        {
+          "title": "Expect \"toBeLessThanOrEqual\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:22:01.729Z",
+          "durationMs": 1,
+          "error": null
+        },
+        {
+          "title": "Navigate",
+          "category": "pw:api",
+          "startTime": "2026-09-09T06:22:01.730Z",
+          "durationMs": 711,
+          "error": null
+        },
+        {
+          "title": "Click",
+          "category": "pw:api",
+          "startTime": "2026-09-09T06:22:02.442Z",
+          "durationMs": 204,
+          "error": null
+        },
+        {
+          "title": "Click",
+          "category": "pw:api",
+          "startTime": "2026-09-09T06:22:02.646Z",
+          "durationMs": 82,
+          "error": null
+        },
+        {
+          "title": "Expect \"toHaveURL\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:22:02.729Z",
+          "durationMs": 5,
+          "error": null
+        },
+        {
+          "title": "Evaluate",
+          "category": "pw:api",
+          "startTime": "2026-09-09T06:22:02.735Z",
+          "durationMs": 18,
+          "error": null
+        },
+        {
+          "title": "Expect \"toBeLessThanOrEqual\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:22:02.753Z",
+          "durationMs": 0,
+          "error": null
+        },
+        {
+          "title": "Navigate",
+          "category": "pw:api",
+          "startTime": "2026-09-09T06:22:02.754Z",
+          "durationMs": 669,
+          "error": null
+        },
+        {
+          "title": "Click",
+          "category": "pw:api",
+          "startTime": "2026-09-09T06:22:03.424Z",
+          "durationMs": 200,
+          "error": null
+        },
+        {
+          "title": "Click",
+          "category": "pw:api",
+          "startTime": "2026-09-09T06:22:03.624Z",
+          "durationMs": 100,
+          "error": null
+        },
+        {
+          "title": "Expect \"toHaveURL\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:22:03.724Z",
+          "durationMs": 7,
+          "error": null
+        },
+        {
+          "title": "Evaluate",
+          "category": "pw:api",
+          "startTime": "2026-09-09T06:22:03.732Z",
+          "durationMs": 3,
+          "error": null
+        },
+        {
+          "title": "Expect \"toBeLessThanOrEqual\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:22:03.735Z",
+          "durationMs": 1,
+          "error": null
+        },
+        {
+          "title": "Navigate",
+          "category": "pw:api",
+          "startTime": "2026-09-09T06:22:03.736Z",
+          "durationMs": 801,
+          "error": null
+        },
+        {
+          "title": "Click",
+          "category": "pw:api",
+          "startTime": "2026-09-09T06:22:04.538Z",
+          "durationMs": 187,
+          "error": null
+        },
+        {
+          "title": "Click",
+          "category": "pw:api",
+          "startTime": "2026-09-09T06:22:04.726Z",
+          "durationMs": 77,
+          "error": null
+        },
+        {
+          "title": "Expect \"toHaveURL\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:22:04.803Z",
+          "durationMs": 24,
+          "error": null
+        },
+        {
+          "title": "Evaluate",
+          "category": "pw:api",
+          "startTime": "2026-09-09T06:22:04.828Z",
+          "durationMs": 3,
+          "error": null
+        },
+        {
+          "title": "Expect \"toBeLessThanOrEqual\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:22:04.831Z",
+          "durationMs": 0,
+          "error": null
+        },
+        {
+          "title": "Navigate",
+          "category": "pw:api",
+          "startTime": "2026-09-09T06:22:04.831Z",
+          "durationMs": 876,
+          "error": null
+        },
+        {
+          "title": "Click",
+          "category": "pw:api",
+          "startTime": "2026-09-09T06:22:05.707Z",
+          "durationMs": 187,
+          "error": null
+        },
+        {
+          "title": "Click",
+          "category": "pw:api",
+          "startTime": "2026-09-09T06:22:05.895Z",
+          "durationMs": 77,
+          "error": null
+        },
+        {
+          "title": "Expect \"toHaveURL\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:22:05.972Z",
+          "durationMs": 4,
+          "error": null
+        },
+        {
+          "title": "Evaluate",
+          "category": "pw:api",
+          "startTime": "2026-09-09T06:22:05.977Z",
+          "durationMs": 4,
+          "error": null
+        },
+        {
+          "title": "Expect \"toBeLessThanOrEqual\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:22:05.982Z",
+          "durationMs": 0,
+          "error": null
+        },
+        {
+          "title": "Navigate",
+          "category": "pw:api",
+          "startTime": "2026-09-09T06:22:05.982Z",
+          "durationMs": 552,
+          "error": null
+        },
+        {
+          "title": "Click",
+          "category": "pw:api",
+          "startTime": "2026-09-09T06:22:06.534Z",
+          "durationMs": 139,
+          "error": null
+        },
+        {
+          "title": "Click",
+          "category": "pw:api",
+          "startTime": "2026-09-09T06:22:06.674Z",
+          "durationMs": 61,
+          "error": null
+        },
+        {
+          "title": "Expect \"toHaveURL\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:22:06.736Z",
+          "durationMs": 3,
+          "error": null
+        },
+        {
+          "title": "Evaluate",
+          "category": "pw:api",
+          "startTime": "2026-09-09T06:22:06.740Z",
+          "durationMs": 2,
+          "error": null
+        },
+        {
+          "title": "Expect \"toBeLessThanOrEqual\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:22:06.742Z",
+          "durationMs": 0,
+          "error": null
+        },
+        {
+          "title": "Navigate",
+          "category": "pw:api",
+          "startTime": "2026-09-09T06:22:06.742Z",
+          "durationMs": 503,
+          "error": null
+        },
+        {
+          "title": "Click",
+          "category": "pw:api",
+          "startTime": "2026-09-09T06:22:07.245Z",
+          "durationMs": 137,
+          "error": null
+        },
+        {
+          "title": "Press \"Escape\"",
+          "category": "pw:api",
+          "startTime": "2026-09-09T06:22:07.383Z",
+          "durationMs": 26,
+          "error": null
+        },
+        {
+          "title": "Expect \"toBeVisible\"",
+          "category": "expect",
+          "startTime": "2026-09-09T06:22:07.409Z",
+          "durationMs": 5012,
+          "error": {
+            "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('button', { name: 'Open menus' })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('button', { name: 'Open menus' }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('button', { name: 'Open menus' })\u001b[22m\n",
+            "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('button', { name: 'Open menus' })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('button', { name: 'Open menus' }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('button', { name: 'Open menus' })\u001b[22m\n\n    at C:\\Users\\MahekPatel\\mcp-qa-learning\\tests\\header-tabs\\mobile-menu.spec.ts:43:68",
+            "location": {
+              "file": "C:\\Users\\MahekPatel\\mcp-qa-learning\\tests\\header-tabs\\mobile-menu.spec.ts",
+              "column": 68,
+              "line": 43
+            },
+            "snippet": "\u001b[0m \u001b[90m 41 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m\"button\"\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m\"Open menu\"\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 42 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mkeyboard\u001b[33m.\u001b[39mpress(\u001b[32m\"Escape\"\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 43 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m\"button\"\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m\"Open menus\"\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 44 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 45 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 46 |\u001b[39m\u001b[0m"
+          }
+        },
+        {
+          "title": "After Hooks",
+          "category": "hook",
+          "startTime": "2026-09-09T06:22:12.422Z",
+          "durationMs": 29,
+          "error": null
+        },
+        {
+          "title": "Worker Cleanup",
+          "category": "hook",
+          "startTime": "2026-09-09T06:22:12.452Z",
+          "durationMs": 396,
+          "error": null
+        }
+      ],
+      "attempts": [
+        {
+          "id": "af9ad73858c9d3830313-4b28a2f7353068583914",
+          "title": "Use every header tab through the mobile menu",
+          "fullTitle": [
+            "",
+            "chromium",
+            "header-tabs\\mobile-menu.spec.ts",
+            "Header navigation tabs",
+            "Use every header tab through the mobile menu"
+          ],
+          "projectName": "chromium",
+          "browserName": "chromium",
+          "file": "C:\\Users\\MahekPatel\\mcp-qa-learning\\tests\\header-tabs\\mobile-menu.spec.ts",
+          "line": 4,
+          "column": 7,
+          "annotations": [],
+          "retries": 0,
+          "status": "failed",
+          "expectedStatus": "passed",
+          "durationMs": 18125,
+          "startedAt": "2026-09-09T06:21:53.625Z",
+          "finishedAt": "2026-09-09T06:22:11.750Z",
+          "error": {
+            "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('button', { name: 'Open menus' })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('button', { name: 'Open menus' }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('button', { name: 'Open menus' })\u001b[22m\n",
+            "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('button', { name: 'Open menus' })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('button', { name: 'Open menus' }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('button', { name: 'Open menus' })\u001b[22m\n\n    at C:\\Users\\MahekPatel\\mcp-qa-learning\\tests\\header-tabs\\mobile-menu.spec.ts:43:68",
+            "location": {
+              "file": "C:\\Users\\MahekPatel\\mcp-qa-learning\\tests\\header-tabs\\mobile-menu.spec.ts",
+              "column": 68,
+              "line": 43
+            },
+            "snippet": "\u001b[0m \u001b[90m 41 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m\"button\"\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m\"Open menu\"\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 42 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mkeyboard\u001b[33m.\u001b[39mpress(\u001b[32m\"Escape\"\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 43 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m\"button\"\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m\"Open menus\"\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 44 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 45 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 46 |\u001b[39m\u001b[0m"
+          },
+          "stdout": [],
+          "stderr": [],
+          "attachments": [],
+          "steps": [
+            {
+              "title": "Before Hooks",
+              "category": "hook",
+              "startTime": "2026-09-09T06:21:53.664Z",
+              "durationMs": 1730,
+              "error": null
+            },
+            {
+              "title": "Set viewport size",
+              "category": "pw:api",
+              "startTime": "2026-09-09T06:21:55.395Z",
+              "durationMs": 7,
+              "error": null
+            },
+            {
+              "title": "Navigate",
+              "category": "pw:api",
+              "startTime": "2026-09-09T06:21:55.403Z",
+              "durationMs": 3559,
+              "error": null
+            },
+            {
+              "title": "Expect \"toBeVisible\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:21:58.971Z",
+              "durationMs": 72,
+              "error": null
+            },
+            {
+              "title": "Click",
+              "category": "pw:api",
+              "startTime": "2026-09-09T06:21:59.044Z",
+              "durationMs": 192,
+              "error": null
+            },
+            {
+              "title": "Expect \"toHaveAttribute\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:21:59.237Z",
+              "durationMs": 6,
+              "error": null
+            },
+            {
+              "title": "Expect \"toBeVisible\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:21:59.244Z",
+              "durationMs": 9,
+              "error": null
+            },
+            {
+              "title": "Expect \"toBeVisible\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:21:59.253Z",
+              "durationMs": 8,
+              "error": null
+            },
+            {
+              "title": "Expect \"toBeVisible\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:21:59.261Z",
+              "durationMs": 3,
+              "error": null
+            },
+            {
+              "title": "Expect \"toBeVisible\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:21:59.265Z",
+              "durationMs": 12,
+              "error": null
+            },
+            {
+              "title": "Expect \"toBeVisible\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:21:59.278Z",
+              "durationMs": 15,
+              "error": null
+            },
+            {
+              "title": "Expect \"toBeVisible\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:21:59.294Z",
+              "durationMs": 10,
+              "error": null
+            },
+            {
+              "title": "Navigate",
+              "category": "pw:api",
+              "startTime": "2026-09-09T06:21:59.305Z",
+              "durationMs": 2103,
+              "error": null
+            },
+            {
+              "title": "Click",
+              "category": "pw:api",
+              "startTime": "2026-09-09T06:22:01.409Z",
+              "durationMs": 211,
+              "error": null
+            },
+            {
+              "title": "Click",
+              "category": "pw:api",
+              "startTime": "2026-09-09T06:22:01.621Z",
+              "durationMs": 99,
+              "error": null
+            },
+            {
+              "title": "Expect \"toHaveURL\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:22:01.720Z",
+              "durationMs": 5,
+              "error": null
+            },
+            {
+              "title": "Evaluate",
+              "category": "pw:api",
+              "startTime": "2026-09-09T06:22:01.726Z",
+              "durationMs": 3,
+              "error": null
+            },
+            {
+              "title": "Expect \"toBeLessThanOrEqual\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:22:01.729Z",
+              "durationMs": 1,
+              "error": null
+            },
+            {
+              "title": "Navigate",
+              "category": "pw:api",
+              "startTime": "2026-09-09T06:22:01.730Z",
+              "durationMs": 711,
+              "error": null
+            },
+            {
+              "title": "Click",
+              "category": "pw:api",
+              "startTime": "2026-09-09T06:22:02.442Z",
+              "durationMs": 204,
+              "error": null
+            },
+            {
+              "title": "Click",
+              "category": "pw:api",
+              "startTime": "2026-09-09T06:22:02.646Z",
+              "durationMs": 82,
+              "error": null
+            },
+            {
+              "title": "Expect \"toHaveURL\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:22:02.729Z",
+              "durationMs": 5,
+              "error": null
+            },
+            {
+              "title": "Evaluate",
+              "category": "pw:api",
+              "startTime": "2026-09-09T06:22:02.735Z",
+              "durationMs": 18,
+              "error": null
+            },
+            {
+              "title": "Expect \"toBeLessThanOrEqual\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:22:02.753Z",
+              "durationMs": 0,
+              "error": null
+            },
+            {
+              "title": "Navigate",
+              "category": "pw:api",
+              "startTime": "2026-09-09T06:22:02.754Z",
+              "durationMs": 669,
+              "error": null
+            },
+            {
+              "title": "Click",
+              "category": "pw:api",
+              "startTime": "2026-09-09T06:22:03.424Z",
+              "durationMs": 200,
+              "error": null
+            },
+            {
+              "title": "Click",
+              "category": "pw:api",
+              "startTime": "2026-09-09T06:22:03.624Z",
+              "durationMs": 100,
+              "error": null
+            },
+            {
+              "title": "Expect \"toHaveURL\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:22:03.724Z",
+              "durationMs": 7,
+              "error": null
+            },
+            {
+              "title": "Evaluate",
+              "category": "pw:api",
+              "startTime": "2026-09-09T06:22:03.732Z",
+              "durationMs": 3,
+              "error": null
+            },
+            {
+              "title": "Expect \"toBeLessThanOrEqual\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:22:03.735Z",
+              "durationMs": 1,
+              "error": null
+            },
+            {
+              "title": "Navigate",
+              "category": "pw:api",
+              "startTime": "2026-09-09T06:22:03.736Z",
+              "durationMs": 801,
+              "error": null
+            },
+            {
+              "title": "Click",
+              "category": "pw:api",
+              "startTime": "2026-09-09T06:22:04.538Z",
+              "durationMs": 187,
+              "error": null
+            },
+            {
+              "title": "Click",
+              "category": "pw:api",
+              "startTime": "2026-09-09T06:22:04.726Z",
+              "durationMs": 77,
+              "error": null
+            },
+            {
+              "title": "Expect \"toHaveURL\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:22:04.803Z",
+              "durationMs": 24,
+              "error": null
+            },
+            {
+              "title": "Evaluate",
+              "category": "pw:api",
+              "startTime": "2026-09-09T06:22:04.828Z",
+              "durationMs": 3,
+              "error": null
+            },
+            {
+              "title": "Expect \"toBeLessThanOrEqual\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:22:04.831Z",
+              "durationMs": 0,
+              "error": null
+            },
+            {
+              "title": "Navigate",
+              "category": "pw:api",
+              "startTime": "2026-09-09T06:22:04.831Z",
+              "durationMs": 876,
+              "error": null
+            },
+            {
+              "title": "Click",
+              "category": "pw:api",
+              "startTime": "2026-09-09T06:22:05.707Z",
+              "durationMs": 187,
+              "error": null
+            },
+            {
+              "title": "Click",
+              "category": "pw:api",
+              "startTime": "2026-09-09T06:22:05.895Z",
+              "durationMs": 77,
+              "error": null
+            },
+            {
+              "title": "Expect \"toHaveURL\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:22:05.972Z",
+              "durationMs": 4,
+              "error": null
+            },
+            {
+              "title": "Evaluate",
+              "category": "pw:api",
+              "startTime": "2026-09-09T06:22:05.977Z",
+              "durationMs": 4,
+              "error": null
+            },
+            {
+              "title": "Expect \"toBeLessThanOrEqual\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:22:05.982Z",
+              "durationMs": 0,
+              "error": null
+            },
+            {
+              "title": "Navigate",
+              "category": "pw:api",
+              "startTime": "2026-09-09T06:22:05.982Z",
+              "durationMs": 552,
+              "error": null
+            },
+            {
+              "title": "Click",
+              "category": "pw:api",
+              "startTime": "2026-09-09T06:22:06.534Z",
+              "durationMs": 139,
+              "error": null
+            },
+            {
+              "title": "Click",
+              "category": "pw:api",
+              "startTime": "2026-09-09T06:22:06.674Z",
+              "durationMs": 61,
+              "error": null
+            },
+            {
+              "title": "Expect \"toHaveURL\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:22:06.736Z",
+              "durationMs": 3,
+              "error": null
+            },
+            {
+              "title": "Evaluate",
+              "category": "pw:api",
+              "startTime": "2026-09-09T06:22:06.740Z",
+              "durationMs": 2,
+              "error": null
+            },
+            {
+              "title": "Expect \"toBeLessThanOrEqual\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:22:06.742Z",
+              "durationMs": 0,
+              "error": null
+            },
+            {
+              "title": "Navigate",
+              "category": "pw:api",
+              "startTime": "2026-09-09T06:22:06.742Z",
+              "durationMs": 503,
+              "error": null
+            },
+            {
+              "title": "Click",
+              "category": "pw:api",
+              "startTime": "2026-09-09T06:22:07.245Z",
+              "durationMs": 137,
+              "error": null
+            },
+            {
+              "title": "Press \"Escape\"",
+              "category": "pw:api",
+              "startTime": "2026-09-09T06:22:07.383Z",
+              "durationMs": 26,
+              "error": null
+            },
+            {
+              "title": "Expect \"toBeVisible\"",
+              "category": "expect",
+              "startTime": "2026-09-09T06:22:07.409Z",
+              "durationMs": 5012,
+              "error": {
+                "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('button', { name: 'Open menus' })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('button', { name: 'Open menus' }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('button', { name: 'Open menus' })\u001b[22m\n",
+                "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('button', { name: 'Open menus' })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('button', { name: 'Open menus' }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('button', { name: 'Open menus' })\u001b[22m\n\n    at C:\\Users\\MahekPatel\\mcp-qa-learning\\tests\\header-tabs\\mobile-menu.spec.ts:43:68",
+                "location": {
+                  "file": "C:\\Users\\MahekPatel\\mcp-qa-learning\\tests\\header-tabs\\mobile-menu.spec.ts",
+                  "column": 68,
+                  "line": 43
+                },
+                "snippet": "\u001b[0m \u001b[90m 41 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m\"button\"\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m\"Open menu\"\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 42 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mkeyboard\u001b[33m.\u001b[39mpress(\u001b[32m\"Escape\"\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 43 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m\"button\"\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m\"Open menus\"\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 44 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 45 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 46 |\u001b[39m\u001b[0m"
+              }
+            },
+            {
+              "title": "After Hooks",
+              "category": "hook",
+              "startTime": "2026-09-09T06:22:12.422Z",
+              "durationMs": 29,
+              "error": null
+            },
+            {
+              "title": "Worker Cleanup",
+              "category": "hook",
+              "startTime": "2026-09-09T06:22:12.452Z",
+              "durationMs": 396,
+              "error": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "stdout": [],
+  "stderr": [],
+  "totalTestFiles": 13
+}
